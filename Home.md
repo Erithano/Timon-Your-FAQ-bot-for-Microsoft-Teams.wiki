@@ -1,4 +1,4 @@
-Please visit [https://aka.ms/Timon](https://aka.ms/timon) for all your info on Timon
+Please visit [aka.ms/Timon](https://aka.ms/timon) for all your info on Timon
 
 
 This repository is under construction...
