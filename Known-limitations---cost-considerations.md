@@ -22,6 +22,7 @@ Continue reading below to see what limitations this license has.
 ### Where can I read more about licensing?
 * Comparison between capabilities for _PVA for Select Microsoft 365 subscriptions_ **vs** _paid, standalone PVA subscription_: https://docs.microsoft.com/en-us/power-virtual-agents/requirements-licensing-subscriptions#power-virtual-agents-for-microsoft-teams-plan
 * Licensing for Power Virtual Agents for Teams: https://docs.microsoft.com/en-us/power-virtual-agents/teams/requirements-licensing-teams
+* Evergreen official licensing guide (PDF): https://go.microsoft.com/fwlink/?linkid=2085130
 
 ## Limitations for Teams PVA
 The Teams PVA license comes with certain limitations, such as:
