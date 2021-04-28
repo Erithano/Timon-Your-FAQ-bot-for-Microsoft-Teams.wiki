@@ -9,7 +9,7 @@
 
 Timon is free to install for those with select Microsoft 365 subscriptions. 
 
-💡 If you can access **Teams**, and if you can add the **Power Virtual Agents app**, then it's likely you already have all the necessary licenses. 
+💡 If you can access **Teams**, and if you can add the **Power Virtual Agents app**, then it's likely you already have all necessary licenses. 
 
 Users of your bot will also need to access Teams, but you can't add users to a team unless they already have access to Teams as a whole.
 
@@ -18,7 +18,7 @@ Timon was created with the free license for Power Virtual Agents in Teams in min
 
 Timon does not use premium connectors and uses less than 250 topics (which is the current topic limitation for Teams PVA bots).
 
-Continue reading below to see what limitations this license have. 
+Continue reading below to see what limitations this license has. 
 ### Where can I read more about licensing?
 * Comparison between capabilities for _PVA for Select Microsoft 365 subscriptions_ **vs** _paid, standalone PVA subscription_: https://docs.microsoft.com/en-us/power-virtual-agents/requirements-licensing-subscriptions#power-virtual-agents-for-microsoft-teams-plan
 * Licensing for Power Virtual Agents for Teams: https://docs.microsoft.com/en-us/power-virtual-agents/teams/requirements-licensing-teams
