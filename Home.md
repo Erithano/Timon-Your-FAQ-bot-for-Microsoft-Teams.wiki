@@ -31,15 +31,15 @@ Timon and Tima add the following to the above work mentioned:
 # Know before you GO 🚀
 
 ❗These are NOT official Microsoft bots.  
-❗Theres is NO SUPPORT included. You're on your own. Use the guide.  
+❗There's is NO SUPPORT included. You're on your own. Use the guide.  
 ❗Again, refer to the guide for any and all specific help around Timon or Tima.  
 ❗More languages may or may not become available. All will show on this page.  
 ❗Timon & Tima's icons are designed by vectorpouch |Freepik  
 ❗This work is supplied for FREE. You're NOT allowed to resell or repackage this in, or as part of, any commercial offer.  
   
 ✅Feel free to edit/add/remove/rename/rebrand. Change ANYTHING to fit your org's needs.  
-✅ Power Virtual Agents Teams app is included in most M365-licenses see details here.  
-✅ If your organization has a "Home app" in Teams, like The Adoption Hub, Timon/Tima makes a fantastic addition.  
+✅Power Virtual Agents Teams app is included in most M365-licenses see details here.  
+✅If your organization has a "Home app" in Teams, like The Adoption Hub, Timon/Tima makes a fantastic addition.  
 ✅For technical support on Power Virtual Agents (PVA), not Timon or Tima, you can of course contact Microsoft support.  
 
 
