@@ -5,7 +5,7 @@ If Timon doesn’t know the answer, users get help sending question/feedback to 
 
 ## Meet Timon
 
-# Download Timon: [DOWNLOAD](https://somelink)
+# Download Timon: [DOWNLOAD](https://aka.ms/LatestTimon)
 
 ## Create the foundation for your Timon in Teams
 
