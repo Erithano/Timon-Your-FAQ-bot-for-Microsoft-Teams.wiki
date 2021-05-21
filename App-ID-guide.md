@@ -1,5 +1,7 @@
-Please use these App IDs when adding multiple Timons to your tenant.
+Please use these App IDs when/if adding multiple Timons to your tenant.
+_These values are prefilled in each respective manifest (Empty Timon Teams app)_
 
+(Languages shown in [ISO 639-1 codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes))
 
 | Language | Code | Full ID                              |
 |----------|------|--------------------------------------|
@@ -14,3 +16,5 @@ Please use these App IDs when adding multiple Timons to your tenant.
 | ES       | 29   | 10645ad9-6d4f-46ae-9e2a-2ab1c5fe8429 |
 | PL       | 2a   | 10645ad9-6d4f-46ae-9e2a-2ab1c5fe842a |
 | FI       | 2b   | 10645ad9-6d4f-46ae-9e2a-2ab1c5fe842b |
+| IT       | 2c   | 10645ad9-6d4f-46ae-9e2a-2ab1c5fe842c |
+| JA       | 2d   | 10645ad9-6d4f-46ae-9e2a-2ab1c5fe842d |
