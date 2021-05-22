@@ -5,7 +5,7 @@ If Timon doesn’t know the answer, users get help sending question/feedback to 
 
 ## Meet Timon
 
-# Download Timon: [DOWNLOAD](https://aka.ms/LatestTimon)
+# Download Timon: [DOWNLOAD](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages)
 
 ## Create the foundation for your Timon in Teams
 
