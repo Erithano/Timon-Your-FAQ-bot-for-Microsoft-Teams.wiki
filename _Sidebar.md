@@ -1,6 +1,7 @@
 ## Table of Contents
 ### Getting started
 * [[Home| Home]]
+* [[About | About]]
 * [[Deployment Guide | Deployment-Guide]]
 * [[Frequently Asked Questions | Frequently-Asked-Questions]]
 
