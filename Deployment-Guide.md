@@ -1,13 +1,18 @@
 ## Timon answers user questions about Teams! 
 If Timon doesn’t know the answer, users get help sending question/feedback to internal experts.  
 
+### Quick links:
+##### Took a break while deploying? Use these links to go back to the step where you stopped! 
+| Step 1:<br>[Download Timon](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/wiki/Deployment-Guide/_edit#step-1---download-timon) | Step 2:<br>[Create the foundation](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/wiki/Deployment-Guide#step-2---create-the-foundation-for-your-timon-in-teams) | Step 3:<br>[Import Timon](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/wiki/Deployment-Guide#step-3---import-timon-to-your-environment) | Step 4:<br>[Verify your progress](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/wiki/Deployment-Guide#step-4---verify-your-progress-and-start-talking-to-timon-your-bot) | Step 5:<br>[Connect to app](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/wiki/Deployment-Guide#step-5---connect-timon-your-bot-to-a-teams-app-so-you-can-test-and-share-it-in-teams) | Step 6:<br>[Pin Timon](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/wiki/Deployment-Guide#step-6---pin-timon-to-the-left-rail-in-teams-for-everyone) |
+|---------------------------|----------------------------------|-------------------------|---------------------------------|---------------------------|----------------------|
+
+
 ## ❗ Important info ❗
 ###### Note that this is not an officially supported template. All work is provided "as is" with the hope of joy and appreciation of the recipient. The Timon template comes without any support or warranties. Several reasons may result in you not being able to fully complete this guide; You may lack rights to create chat bots; your admin may have made settings that prevent the above, etc. This guide covers only Power Virtual Agents app in Teams, which is included in most M365-licenses (see [Cost Considerations(Known-limitations---cost-considerations.md)]). 
 
 ###### Needs to be enabled in Teams admin center. This is not to be confused with the Power Virtual Agents web app (a paid standalone license is required for your organization) where you need to be assigned the ability to use Power Virtual Agents through the Microsoft 365 admin center. Read more about the differences here. 
 ###### This work is being done with ❤ as well as the hope that it will help you and others further, resulting in many saved working days
 
-## 
 
 ## Step 1 - Download Timon
 To deploy Timon to your own Teams environment, you will need to download two .zip files specific to your selected language.
