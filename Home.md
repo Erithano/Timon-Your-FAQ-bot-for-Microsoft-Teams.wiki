@@ -1,4 +1,8 @@
-Welcome to the Timon-Your-FAQ-bot-for-Microsoft-Teams wiki!
+**Welcome** to the Timon-Your-FAQ-bot-for-Microsoft-Teams wiki!
+
+###### 💡  Use the Table of Contents section in the sidebar to navigate the wiki.
+
+### About Timon
 
  **Timon** was born in 2021. Inspired by [_aka.ms/AdoptBot_](https://aka.ms/adoptbot)
 
