@@ -19,4 +19,4 @@ _These values are prefilled in each respective language manifest (Empty Timon Te
 | Finnish   | FI            | 2b      | 10645ad9-6d4f-46ae-9e2a-2ab1c5fe842b |
 | Italian   | IT            | 2c      | 10645ad9-6d4f-46ae-9e2a-2ab1c5fe842c |
 | Japanese  | JA            | 2d      | 10645ad9-6d4f-46ae-9e2a-2ab1c5fe842d |
-| Danish    | DA            | 2d      | 10645ad9-6d4f-46ae-9e2a-2ab1c5fe842d |
+| Danish    | DA            | 2e      | 10645ad9-6d4f-46ae-9e2a-2ab1c5fe842e |
