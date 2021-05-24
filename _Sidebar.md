@@ -1,7 +1,7 @@
 ## Table of Contents
 ### Getting started
 * [[Home| Home]]
-* [[About | About]]
+* [[About Timon | About]]
 * [[Deployment Guide | Deployment-Guide]]
 * [[Frequently Asked Questions | Frequently-Asked-Questions]]
 
