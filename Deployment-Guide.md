@@ -310,10 +310,11 @@ Soon it’ll look like the image at the top of [step 5](Deployment-Guide#pin-tim
 ###### 💡 Tip: See if you missed something, go through the steps again. 
 
 # Otherwise: Congratulations😀🚀👍! #
-You now have Timon deployed to your own environment in your organization. It is now up to you do make any edits or additions - if you want to!
+You now have Timon deployed to your own environment in your organization. 
+
+It is now up to you do make any edits or additions - if you want to!
 
 Note that most links in Timon's replies are so-called "evergreen" links. 
-
 They point to official Microsoft support articles and/or Microsoft Docs. These are kept up to date by Microsoft. Even if you decided not to maintain or develop your Timon, the links will still carry users to up-to-date information. This guide only covers the bot Timon, who can now answer user questions about Teams in Teams (thanks to "PVA")! 
 
 ### ❗ Important reminder ❗
