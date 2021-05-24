@@ -1,4 +1,5 @@
-## Timon - your FAQ bot for Microsoft Teams
+## Table of Contents
+### Getting started
 * [[Home| Home]]
 * [[Deployment Guide | Deployment-Guide]]
 
