@@ -1,4 +1,4 @@
-# About Timon/Tima
+## About Timon/Tima
 
 This project has contributed to and leverages help, insights, and work from others like "Microsoft's Golden QnA pairs" and the [AdoptBot-concept](https://aka.ms/adoptbot).
 Links in most answers point to official evergreen Microsoft sources like support.office.com and docs.microsoft.com for the chosen language.  
