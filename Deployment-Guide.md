@@ -218,7 +218,7 @@ To deploy Timon to your own Teams environment, you will need to download two .zi
     Wanna find out? Onwards to the final step!
   
     
-## Pin Timon to the left rail in Teams, for everyone! ##
+## Step 6 - Pin Timon to the left rail in Teams, for everyone! ##
   
 *NOTE: To be able to pin a newly uploaded "Custom app", you may need to be patient for about **24-48h** before it becomes possible in your tenant. You can try right away but may face an error message, indicating you can’t save the setup policy right now. You don't have to contact support. **Simply try again within 24-48h**.*  
 *If you want to pin your bot only for champions, early adopters and/or testers, create your own setup policy: [Docs link](https://docs.microsoft.com/en-us/microsoftteams/teams-app-setup-policies).*
