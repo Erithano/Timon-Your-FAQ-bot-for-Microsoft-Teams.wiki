@@ -10,7 +10,11 @@ Yes, that's all possible! Just remember that PVA for Teams has a limit of 250 to
 Yes, go ahead! Once you have Timon installed in your own environment, you are free to rename and edit the bot as you like.
 
 #### ▪️ How do I make Timon more advanced?
-You can create Power Automate flows to give Timon new capabilities. 
+Use Power Automate flows to give Timon new capabilities. Remember to create the flows within Power Virtual Agents.
+
+
+#### ▪️ Can I integrate Timon with another app that we have already made?
+You can add Timon as a tab to an existing app by editing your app manifest in App Studio. Follow the deployment instructions and get to the step where you can find the Timon's Bot/App ID in Power Virtual Agents. Add this ID to the bot tab in your app manifest.
 
 ### Multiple languages
 #### ▪️ Can Timon speak multiple languages?
