@@ -1,24 +1,32 @@
 ## Timon answers user questions about Teams! 
 If Timon doesn’t know the answer, users get help sending question/feedback to internal experts.  
 
-## Important info:
-❗` Note that this is not an officially supported template. All work is provided "as is" with the hope of joy and appreciation of the recipient. The Timon template comes without any support or warranties. Several reasons may result in you not being able to fully complete this guide; You may lack rights to create chat bots; your admin may have made settings that prevent the above, etc. This guide covers only Power Virtual Agents app in Teams, which is included in most M365-licenses (see [Cost Considerations(Known-limitations---cost-considerations.md)]). Needs to be enabled in Teams admin center. This is not to be confused with the Power Virtual Agents web app (a paid standalone license is required for your organization) where you need to be assigned the ability to use Power Virtual Agents through the Microsoft 365 admin center. Read more about the differences here. This work is being done with ❤ as well as the hope that it will help you and others further, resulting in many saved working days`❗
+## ❗ Important info ❗
+###### Note that this is not an officially supported template. All work is provided "as is" with the hope of joy and appreciation of the recipient. The Timon template comes without any support or warranties. Several reasons may result in you not being able to fully complete this guide; You may lack rights to create chat bots; your admin may have made settings that prevent the above, etc. This guide covers only Power Virtual Agents app in Teams, which is included in most M365-licenses (see [Cost Considerations(Known-limitations---cost-considerations.md)]). 
+
+###### Needs to be enabled in Teams admin center. This is not to be confused with the Power Virtual Agents web app (a paid standalone license is required for your organization) where you need to be assigned the ability to use Power Virtual Agents through the Microsoft 365 admin center. Read more about the differences here. 
+###### This work is being done with ❤ as well as the hope that it will help you and others further, resulting in many saved working days
 
 ## 
 
 ## Step 1 - Download Timon
-To deploy Timon to your own Teams environment, you will need to download two .zip file specific to your selected language.
+To deploy Timon to your own Teams environment, you will need to download two .zip files specific to your selected language.
 
 1. [Go here to find the overview of all available languages](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages)
 1. Go then to the language folder of your choice
-1. Find two .zip files listed and click on 
+1. Find the two zip files listed and click on one of them
 1. Press the "download" (or "view raw") button to download it
+1. Go back and repeat the two steps for the second .zip file
+
+##### You should now have these two files downloaded to your computer:
+1. A zip file containing Timon (file names vary)
+1. A zip file called **Timon Empty Manifest**(your language)**.zip**
 
 ## Step 2 - Create the foundation for your Timon in Teams
 
 1. Create or use an existing Team you want to associate with Timon (your bot), add users, make them team owners if they are to edit/improve Timon going forward.   
 
-    💡If you're creating a new team, create two new channels while you’re at it. They’ll be used later in this guide. See suggestion:  
+    ###### 💡 If you're creating a new team, create two new channels while you’re at it. They’ll be used later in this guide. See suggestion:  
     [[/images/Guide1.1.jpg]]  
     Create a regular team. If using Teams for Education, a “Class team” won’t work.
 
@@ -26,7 +34,7 @@ To deploy Timon to your own Teams environment, you will need to download two .zi
 
 3.	In **Power Virtual Agents**, select **Start now** -> and select the team to associate Timon with. In this guide, the team "Timon’s Support Team" was selected. 
 
-    💡 The chosen team does not limit your bot. The goal is to let everyone access Timon after this guide. Everything will make sense as you follow the guide (hopefully) 😉
+    ###### 💡 The chosen team does not limit your bot to that specific team. The goal is to let everyone access Timon after this guide. Everything will make sense as you follow the guide (hopefully) 😉
     [[/images/Guide1.2.jpg]]  
 
 4.	Type a name ("Empty bot” for example – this bot will not be used as you’re importing Timon. Just needed to open the environment). Select **English** as the language! 
@@ -87,7 +95,7 @@ To deploy Timon to your own Teams environment, you will need to download two .zi
     **Filter** display names by type **“Cloud flows”** and **select**:  
     **"Notify a Teams channel about user questions"**  
     [[/images/Guide2.11.jpg]]  
-    💡Start with that flow (1.). When you finish step 6 below, repeat the steps for the flow:  
+    💡 Start with that flow (1.). When you finish step 6 below, repeat the steps for the flow:  
     **"Send user feedback to a Teams channel"** (2.).  
   
 3.	Select **Edit** in the upper left. 
@@ -146,13 +154,13 @@ To deploy Timon to your own Teams environment, you will need to download two .zi
     *Please Note! You can't chat with yourself, so the button won’t work for you!*   
     *Otherwise, the button opens a 1:1 chat with the person who submitted the question.*  
 
-💡 Feel free to write “share feedback” if you wish to test the feedback flow as well (I would).  
+###### 💡 Feel free to write “share feedback” if you wish to test the feedback flow as well (I would).  
   
 ## Step 5 - Connect Timon (your bot) to a Teams App so you can test and share it in Teams!
   
 1.	Sharing is caring. Locate your ID. Click **Publish** -> **Share the bot** -> **Submit for admin approval.** (Relax! Nothing is sent at the first click 😉)  
     [[/images/Guide4.1.jpg]]  
-    💡 *Sure, you could click **Open the bot** to quickly try Timon in Teams for yourself. But it’s not the full Teams app experience. Trust the guide. Keep going. You got this far, right 😊?*
+    ###### 💡 *Sure, you could click **Open the bot** to quickly try Timon in Teams for yourself. But it’s not the full Teams app experience. Trust the guide. Keep going. You got this far, right 😊?*
       
 2.	**Scroll down** to locate your unique ID (Called App ID in the PVA UI). Copy it.  
     [[/images/Guide4.2.jpg]]  
@@ -182,7 +190,7 @@ To deploy Timon to your own Teams environment, you will need to download two .zi
   
 7.	Click **Bots** -> **Set up** to connect your Bot ID to the Teams App.
     [[/images/Guide4.4.jpg]]  
-    *Did you notice the black theme switch? Gotta, keep you awake* 💡*. So close now!*
+    ###### *Did you notice the black theme switch? Gotta, keep you awake*
   
 8.	Existing bot -> Connect to a different bot id -> Paste your ID -> Scope: Personal -> **SAVE**
     [[/images/Guide4.5.jpg]]  
@@ -196,9 +204,9 @@ To deploy Timon to your own Teams environment, you will need to download two .zi
     **Note:** DO NOT CLICK THE GENERATE BUTTON! Also note, that you should use different IDs per language. See [App-ID](App-ID-guide).
       
       
-    *Please note: If your org is deploying multiple Timons in different languages, you need to change your App ID for the other ones. Just change the last digit to 2 and then 3 etc. for each Timon in another language. Why? All Teams App IDs in a tenant must be unique to avoid issues.*
+    *Please note: If your org is deploying multiple Timons in different languages, you need to change your App ID for the other ones. Use the [App-ID guide](App-ID-guide) to find a fitting ID. Why? All Teams App IDs in a tenant must be unique to avoid issues.*
      [[/images/Guide4.7.jpg]]  
-     💡Optional: Change the Developer name from “Your Organization” to something more appropriate/fun cool/catchy and edit the description if you like.
+     ###### 💡 Optional: Change the Developer name from “Your Organization” to something more appropriate/fun cool/catchy and edit the description if you like.
   
   
 10.	Download your new Timon Teams app. Go to **Test and distribute** -> **Download**
@@ -229,7 +237,7 @@ The Teams Administrator or Global Admin can make it happen in the Teams Admin Ce
        
     Here you can enable or double-check that "Custom Apps" is allowed.  
   
-    💡This choice is independent of allowing "third-party apps”, so you don't have to turn it on/off if it goes against internal regulations! 
+    ###### 💡 This choice is independent of allowing "third-party apps”, so you don't have to turn it on/off if it goes against internal regulations! 
   
     [[/images/Guide5.3.jpg]]  
     Unconfirmed rumor: Gandalf 🧙‍♂‍ and another wise app wizard 🧙‍♀️ once said:
@@ -293,7 +301,8 @@ See if you missed something, go through the steps again.
 # Otherwise: Congratulations😀🚀👍! #
 Note that most links in Timon's replies are so called "evergreen". They point to official Microsoft support articles and/or Microsoft Docs. These are kept up to date by Microsoft. Even if you decided not to maintain or develop your Timon, the links will still carry users to up-to-date information. This guide only covers the bot Timon, who can now answer user questions about Teams in Teams (thanks to "PVA")! 
 
-❗ *Note that this is not an officially supported template. All work is provided "as is" with the hope of joy and appreciation of the recipient. _The Timon template comes without any support or warranties._ Several reasons may result in you not being able to fully complete this guide; You may lack rights to create chat bots; your admin may have made settings that prevent the above, etc. **This guide covers only** [Power Virtual Agents app in Teams](https://docs.microsoft.com/en-us/power-virtual-agents/teams/fundamentals-what-is-power-virtual-agents-teams), which is included in most M365-licenses (see Appendix 4). Needs to be enabled in Teams admin center. This is not to be confused with the [Power Virtual Agents web app](https://docs.microsoft.com/en-us/power-virtual-agents/fundamentals-what-is-power-virtual-agents-portal) (a paid standalone license is required for your organization) where you need to be assigned the ability to use Power Virtual Agents through the Microsoft 365 admin center. [Read more about the differences here.](https://docs.microsoft.com/en-us/power-virtual-agents/requirements-licensing-subscriptions) This work is being done with❤ as well as the hope that it will help you and others further, resulting in many saved working days❗*
+
+ *Note that this is not an officially supported template. All work is provided "as is" with the hope of joy and appreciation of the recipient. _The Timon template comes without any support or warranties._ Several reasons may result in you not being able to fully complete this guide; You may lack rights to create chat bots; your admin may have made settings that prevent the above, etc. **This guide covers only** [Power Virtual Agents app in Teams](https://docs.microsoft.com/en-us/power-virtual-agents/teams/fundamentals-what-is-power-virtual-agents-teams), which is included in most M365-licenses (see Appendix 4). Needs to be enabled in Teams admin center. This is not to be confused with the [Power Virtual Agents web app](https://docs.microsoft.com/en-us/power-virtual-agents/fundamentals-what-is-power-virtual-agents-portal) (a paid standalone license is required for your organization) where you need to be assigned the ability to use Power Virtual Agents through the Microsoft 365 admin center. [Read more about the differences here.](https://docs.microsoft.com/en-us/power-virtual-agents/requirements-licensing-subscriptions) This work is being done with❤ as well as the hope that it will help you and others further, resulting in many saved working days❗*
 
 
 
