@@ -1,7 +1,7 @@
 ## Let's get Timon on Teams!
 This article guides you through every step you need to do in order to deploy Timon to your own Teams environment. 
 
-### 🔗 Quick links:
+#### 🔗 Quick links:
 ##### Took a break while deploying? Use these links to go back to the step where you stopped! 
 | Step 1:<br>[Download Timon](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/wiki/Deployment-Guide#step-1---download-timon) | Step 2:<br>[Create the foundation](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/wiki/Deployment-Guide#step-2---create-the-foundation-for-your-timon-in-teams) | Step 3:<br>[Import Timon](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/wiki/Deployment-Guide#step-3---import-timon-to-your-environment) | Step 4:<br>[Verify your progress](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/wiki/Deployment-Guide#step-4---verify-your-progress-and-start-talking-to-timon-your-bot) | Step 5:<br>[Connect to app](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/wiki/Deployment-Guide#step-5---connect-timon-your-bot-to-a-teams-app-so-you-can-test-and-share-it-in-teams) | Step 6:<br>[Pin Timon](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/wiki/Deployment-Guide#step-6---pin-timon-to-the-left-rail-in-teams-for-everyone) |
 |---------------------------|----------------------------------|-------------------------|---------------------------------|---------------------------|----------------------|
@@ -292,16 +292,29 @@ The Teams Administrator or Global Admin can make it happen in the Teams Admin Ce
 5.	The finale🎉! 
     Teams apps🡒 Setup policies 🡒 Global (org-wide) 🡒 Add apps 🡒 Save
     [[/images/Guide5.9.jpg]]  
-    YAY🥳🐱‍🏍! Soon it’ll look like the image at the top of [step 5](Deployment-Guide#pin-timon-to-the-left-rail-in-teams-for-everyone) for all! #BePatient
+
+
+    YAY🥳🐱‍🏍! 
+
+Soon it’ll look like the image at the top of [step 5](Deployment-Guide#pin-timon-to-the-left-rail-in-teams-for-everyone) for all! #BePatient
       
-      🚀🚀🚀🚀🧑‍🚀👩‍🚀👨‍🚀🚀🚀🚀🚀
-        Mission Accomplished  
+**Does it work? If so:**
+
+###    🚀🚀🚀👩‍🚀👨‍🚀🚀🚀🚀
+
+###    Mission Accomplished! 
+###    🚀🚀🚀🚀🚀🚀🚀🚀
       
-    Did you come all this way and it won’t work? Seriously? 
-See if you missed something, go through the steps again. 
+**Or...**
+###### 🤔 Did you come all this way and it won’t work? Seriously? 
+###### 💡 Tip: See if you missed something, go through the steps again. 
 
 # Otherwise: Congratulations😀🚀👍! #
-Note that most links in Timon's replies are so called "evergreen". They point to official Microsoft support articles and/or Microsoft Docs. These are kept up to date by Microsoft. Even if you decided not to maintain or develop your Timon, the links will still carry users to up-to-date information. This guide only covers the bot Timon, who can now answer user questions about Teams in Teams (thanks to "PVA")! 
+You now have Timon deployed to your own environment in your organization. It is now up to you do make any edits or additions - if you want to!
+
+Note that most links in Timon's replies are so-called "evergreen" links. 
+
+They point to official Microsoft support articles and/or Microsoft Docs. These are kept up to date by Microsoft. Even if you decided not to maintain or develop your Timon, the links will still carry users to up-to-date information. This guide only covers the bot Timon, who can now answer user questions about Teams in Teams (thanks to "PVA")! 
 
 ### ❗ Important reminder ❗
 ###### Note that this is not an officially supported template. All work is provided "as is" with the hope of joy and appreciation of the recipient. 
