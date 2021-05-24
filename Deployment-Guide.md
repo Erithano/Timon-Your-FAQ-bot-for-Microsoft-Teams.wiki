@@ -123,9 +123,8 @@ To deploy Timon to your own Teams environment, you will need to download two .zi
 
 2.	Optional beauty. Click **Manage** 🡒 **Details** 🡒 Change icon from default 🡒 **Save**.  
     [[/images/Guide2.18.jpg]]  
-    *NOTE❗* Want to use Timon's icon? You can if you write in the bot's long description that the  
-    “icon was designed by [vectorpouch | Freepik](https://www.freepik.com/vectorpouch)”, as described in the image’s license.  
-    [Read image license](https://1drv.ms/t/s!ArJvqrjmUrDWh7EcnLdBa8EIBCOaYQ?e=Jdwgfo) - then click here to: [download Timon as png icon 192x192 (29 Kb)](https://1drv.ms/u/s!ArJvqrjmUrDWh7NX7yQYb554UXdt7A?e=Zt6onn)  
+    ###### *NOTE❗* Want to use Timon's icon? You can if you write in the bot's long description that the “icon was designed by [vectorpouch | Freepik](https://www.freepik.com/vectorpouch)”, as described in the image’s license.  
+    ###### [Read image license](https://1drv.ms/t/s!ArJvqrjmUrDWh7EcnLdBa8EIBCOaYQ?e=Jdwgfo) - then click here to: [download Timon as png icon 192x192 (29 Kb)](https://1drv.ms/u/s!ArJvqrjmUrDWh7NX7yQYb554UXdt7A?e=Zt6onn)  
   
 3.	Time to publish! – Go to **Publish** and **Publish** your Timon for the first time.  
     [[/images/Guide2.19.jpg]]  
@@ -166,8 +165,8 @@ To deploy Timon to your own Teams environment, you will need to download two .zi
 3.	If you already have the [Adoption Hub](https://aka.ms/TheAdoptionHub) or your own home app, use that Teams app.
     *"What are you talking about?" – Well, some organizations have existing apps they are adding Timon into.* **Skip this step if just deploying Timon.**
       
-4.	Get your empty premade Teams App for Timon ("**Timon Empty Manifest** (your language)**.zip**")ready that you downloaded in Step 1. Did you forget to download it? You can find it in the same [language folder](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages) that you found Timon's zip file.
-    (Yes, another zip-file. But pretty sweet not having to do one from scratch…😉)  
+4.	Get your empty premade Teams App for Timon ("**Timon Empty Manifest** (your language)**.zip**")ready that you downloaded in Step 1. 
+###### Did you forget to download it? You can find it in the same [language folder](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages) that you found Timon's zip file. (Yes, another zip-file. But pretty sweet not having to do one from scratch…😉)  
       
 5. 	Search for and open **App Studio** in Teams 🡒 Import the zip-file  
     [[/images/Guide4.3.jpg]]  
@@ -187,8 +186,10 @@ To deploy Timon to your own Teams environment, you will need to download two .zi
 
   
 7.	Click **Bots** 🡒 **Set up** to connect your Bot ID to the Teams App.
+
     [[/images/Guide4.4.jpg]]  
-    ###### *Did you notice the black theme switch? Gotta, keep you awake*
+
+    ###### *Did you notice the black theme switch? Good, gotta keep you awake - just a few more things to do! 😋*
   
 8.	Existing bot 🡒 Connect to a different bot id 🡒 Paste your ID 🡒 Scope: Personal 🡒 **SAVE**
     [[/images/Guide4.5.jpg]]  
@@ -203,11 +204,14 @@ To deploy Timon to your own Teams environment, you will need to download two .zi
       
       
     *Please note: If your org is deploying multiple Timons in different languages, you need to change your App ID for the other ones. Use the [App-ID guide](App-ID-guide) to find a fitting ID. Why? All Teams App IDs in a tenant must be unique to avoid issues.*
+
      [[/images/Guide4.7.jpg]]  
+
      ###### 💡 Optional: Change the Developer name from “Your Organization” to something more appropriate/fun cool/catchy and edit the description if you like.
   
   
 10.	Download your new Timon Teams app. Go to **Test and distribute** 🡒 **Download**
+
      [[/images/Guide4.8.jpg]]  
        
     You now have a custom app with your Timon!  
@@ -300,9 +304,11 @@ See if you missed something, go through the steps again.
 Note that most links in Timon's replies are so called "evergreen". They point to official Microsoft support articles and/or Microsoft Docs. These are kept up to date by Microsoft. Even if you decided not to maintain or develop your Timon, the links will still carry users to up-to-date information. This guide only covers the bot Timon, who can now answer user questions about Teams in Teams (thanks to "PVA")! 
 
 ### ❗ Important reminder ❗
-###### Note that this is not an officially supported template. All work is provided "as is" with the hope of joy and appreciation of the recipient. _The Timon template comes without any support or warranties._ 
+###### Note that this is not an officially supported template. All work is provided "as is" with the hope of joy and appreciation of the recipient. 
 
-###### Several reasons may result in you not being able to fully complete this guide; You may lack rights to create chat bots; your admin may have made settings that prevent the above, etc. **This guide covers only** [Power Virtual Agents app in Teams](https://docs.microsoft.com/en-us/power-virtual-agents/teams/fundamentals-what-is-power-virtual-agents-teams), which is included in most M365-licenses (see Appendix 4). 
+###### _The Timon template comes without any support or warranties._ 
+
+###### Several reasons may result in you not being able to fully complete this guide; You may lack rights to create chat bots; your admin may have made settings that prevent the above, etc. **This guide covers only** [Power Virtual Agents app in Teams](https://docs.microsoft.com/en-us/power-virtual-agents/teams/fundamentals-what-is-power-virtual-agents-teams), which is included in most M365-licenses. 
 
 ###### Needs to be enabled in Teams admin center. This is not to be confused with the [Power Virtual Agents web app](https://docs.microsoft.com/en-us/power-virtual-agents/fundamentals-what-is-power-virtual-agents-portal) (a paid standalone license is required for your organization) where you need to be assigned the ability to use Power Virtual Agents through the Microsoft 365 admin center. [Read more about the differences here.](https://docs.microsoft.com/en-us/power-virtual-agents/requirements-licensing-subscriptions) 
 
