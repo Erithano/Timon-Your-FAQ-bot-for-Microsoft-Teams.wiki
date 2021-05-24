@@ -2,6 +2,7 @@
 ### Getting started
 * [[Home| Home]]
 * [[Deployment Guide | Deployment-Guide]]
+* [[Frequently Asked Questions | Frequently-Asked-Questions]]
 
 
 ### Deployment Appendix
