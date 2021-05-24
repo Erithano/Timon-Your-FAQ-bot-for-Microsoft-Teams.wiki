@@ -200,7 +200,7 @@ To deploy Timon to your own Teams environment, you will need to download two .zi
 
 
 9.	**App ID** - Confirm this ID: **10645ad9-6d4f-46ae-9e2a-2ab1c5fe8421**  
-    **Note:** DO NOT CLICK THE GENERATE BUTTON! Also note, that you should use different IDs per language. See [App-ID](App-ID-guide).
+    **Note:** DO NOT CLICK THE GENERATE BUTTON! Also note, that you should use different IDs per language. See the [App-ID guide](App-ID-guide).
       
       
     *Please note: If your org is deploying multiple Timons in different languages, you need to change your App ID for the other ones. Use the [App-ID guide](App-ID-guide) to find a fitting ID. Why? All Teams App IDs in a tenant must be unique to avoid issues.*
@@ -226,12 +226,13 @@ To deploy Timon to your own Teams environment, you will need to download two .zi
 *If you want to pin your bot only for champions, early adopters and/or testers, create your own setup policy: [Docs link](https://docs.microsoft.com/en-us/microsoftteams/teams-app-setup-policies).*
   
 **Final results** for you and all your teammates in Teams if you follow this approach:  
-Fun fact: Dark Mode – less white light in your eyes. Can be changed under your profile settings in Teams 😎.  
+  
 Also, if you use the Adoption Hub or another home app you can pin that one instead. You’re the boss.  
      [[/images/Guide5.1.jpg]]  
+###### Fun fact: Teams is available in Dark Mode – less white light in your eyes. Can be changed under your profile settings in Teams 😎.
   
-**Who and how do you fix it?** 
-The Teams Administrator or Global Admin can make it happen in the Teams Admin Center 🎯
+#### Who can pin the app? How is it done?
+The **Teams Administrator** or **Global Admin** can make it happen in the **Teams Admin Center** 🎯
 
 1.  [Go to the Team Admin Center and select Teams Apps 🡒 Manage Apps](https://admin.teams.microsoft.com/policies/manage-apps)  
     Start by clicking the "Org-wide app settings"-button to allow your own custom apps (which Timon is an example of).  
