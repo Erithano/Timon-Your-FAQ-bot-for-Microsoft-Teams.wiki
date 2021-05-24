@@ -1,7 +1,7 @@
-## Timon answers user questions about Teams! 
-If Timon doesn’t know the answer, users get help sending question/feedback to internal experts.  
+## Let's get Timon on Teams!
+This article guides you through every step you need to do in order to deploy Timon to your own Teams environment. 
 
-### Quick links:
+### 🔗 Quick links:
 ##### Took a break while deploying? Use these links to go back to the step where you stopped! 
 | Step 1:<br>[Download Timon](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/wiki/Deployment-Guide#step-1---download-timon) | Step 2:<br>[Create the foundation](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/wiki/Deployment-Guide#step-2---create-the-foundation-for-your-timon-in-teams) | Step 3:<br>[Import Timon](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/wiki/Deployment-Guide#step-3---import-timon-to-your-environment) | Step 4:<br>[Verify your progress](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/wiki/Deployment-Guide#step-4---verify-your-progress-and-start-talking-to-timon-your-bot) | Step 5:<br>[Connect to app](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/wiki/Deployment-Guide#step-5---connect-timon-your-bot-to-a-teams-app-so-you-can-test-and-share-it-in-teams) | Step 6:<br>[Pin Timon](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/wiki/Deployment-Guide#step-6---pin-timon-to-the-left-rail-in-teams-for-everyone) |
 |---------------------------|----------------------------------|-------------------------|---------------------------------|---------------------------|----------------------|
@@ -14,7 +14,7 @@ To deploy Timon to your own Teams environment, you will need to download two .zi
 1. Go then to the language folder of your choice
 1. Find the two zip files listed and click on one of them
 1. Press the "download" (or "view raw") button to download it
-1. Go back and repeat the two steps for the second .zip file
+1. Go back and repeat the last two steps for the second .zip file
 
 ##### You should now have these two files downloaded to your computer:
 1. A zip file containing Timon (file names vary)
