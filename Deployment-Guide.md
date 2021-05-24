@@ -1,13 +1,20 @@
 ## Timon answers user questions about Teams! 
 If Timon doesn’t know the answer, users get help sending question/feedback to internal experts.  
 
-❗ Note that this is not an officially supported template. All work is provided "as is" with the hope of joy and appreciation of the recipient. The Timon template comes without any support or warranties. Several reasons may result in you not being able to fully complete this guide; You may lack rights to create chat bots; your admin may have made settings that prevent the above, etc. This guide covers only Power Virtual Agents app in Teams, which is included in most M365-licenses (see [Cost Considerations(Known-limitations---cost-considerations.md)]). Needs to be enabled in Teams admin center. This is not to be confused with the Power Virtual Agents web app (a paid standalone license is required for your organization) where you need to be assigned the ability to use Power Virtual Agents through the Microsoft 365 admin center. Read more about the differences here. This work is being done with ❤ as well as the hope that it will help you and others further, resulting in many saved working days❗
+## Important info:
+❗` Note that this is not an officially supported template. All work is provided "as is" with the hope of joy and appreciation of the recipient. The Timon template comes without any support or warranties. Several reasons may result in you not being able to fully complete this guide; You may lack rights to create chat bots; your admin may have made settings that prevent the above, etc. This guide covers only Power Virtual Agents app in Teams, which is included in most M365-licenses (see [Cost Considerations(Known-limitations---cost-considerations.md)]). Needs to be enabled in Teams admin center. This is not to be confused with the Power Virtual Agents web app (a paid standalone license is required for your organization) where you need to be assigned the ability to use Power Virtual Agents through the Microsoft 365 admin center. Read more about the differences here. This work is being done with ❤ as well as the hope that it will help you and others further, resulting in many saved working days`❗
 
-## Meet Timon
+## 
 
-# Download Timon: [DOWNLOAD](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages)
+## Step 1 - Download Timon
+To deploy Timon to your own Teams environment, you will need to download two .zip file specific to your selected language.
 
-## Create the foundation for your Timon in Teams
+1. [Go here to find the overview of all available languages](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages)
+1. Go then to the language folder of your choice
+1. Find two .zip files listed and click on 
+1. Press the "download" (or "view raw") button to download it
+
+## Step 2 - Create the foundation for your Timon in Teams
 
 1. Create or use an existing Team you want to associate with Timon (your bot), add users, make them team owners if they are to edit/improve Timon going forward.   
 
@@ -25,7 +32,7 @@ If Timon doesn’t know the answer, users get help sending question/feedback to 
 4.	Type a name ("Empty bot” for example – this bot will not be used as you’re importing Timon. Just needed to open the environment). Select **English** as the language! 
     *Just retry in case of an error. PVA can be too fast for itself on first launch* 😉
 
-## Import Timon to your environment
+## Step 3 - Import Timon to your environment
 ### Find and access your new environment in a browser
 
 1.	Open [flow.microsoft.com](https://flow.microsoft.com) (Power Automate)
@@ -34,7 +41,7 @@ If Timon doesn’t know the answer, users get help sending question/feedback to 
      [[/images/Guide2.1.jpg]]  
 
 
-### Import Timon into your Power Virtual Agents Teams app
+###  Import Timon into your Power Virtual Agents Teams app
 
 1.	Import Timon's zip file through **Solutions** -> **Import**. Select Browse. Find Timon's zip file. 
     [[/images/Guide2.2.jpg]]  
@@ -117,7 +124,7 @@ If Timon doesn’t know the answer, users get help sending question/feedback to 
 3.	Time to publish! – Go to **Publish** and **Publish** your Timon for the first time.  
     [[/images/Guide2.19.jpg]]  
   
-## Verify your progress and start talking to Timon (your bot)
+## Step 4 - Verify your progress and start talking to Timon (your bot)
   
 1.	**Optional but fun**, so let’s do it! Hungry for progress? Say hi to your Timon (bot).  
     [[/images/Guide3.1.jpg]]  
@@ -141,7 +148,7 @@ If Timon doesn’t know the answer, users get help sending question/feedback to 
 
 💡 Feel free to write “share feedback” if you wish to test the feedback flow as well (I would).  
   
-## Connect Timon (your bot) to a Teams App so you can test and share it in Teams!
+## Step 5 - Connect Timon (your bot) to a Teams App so you can test and share it in Teams!
   
 1.	Sharing is caring. Locate your ID. Click **Publish** -> **Share the bot** -> **Submit for admin approval.** (Relax! Nothing is sent at the first click 😉)  
     [[/images/Guide4.1.jpg]]  
@@ -153,7 +160,7 @@ If Timon doesn’t know the answer, users get help sending question/feedback to 
 3.	If you already have the [Adoption Hub](https://aka.ms/TheAdoptionHub) or your own home app, use that Teams app.
     *"What are you talking about?" – Well, some organizations have existing apps they are adding Timon into.* **Skip this step if just deploying Timon.**
       
-4.	Download your empty premade Teams App for Timon 🔽 here 🔽 
+4.	Get your empty premade Teams App for Timon ("**Timon Empty Manifest** (your language)**.zip**")ready that you downloaded in Step 1. Did you forget to download it? You can find it in the same [language folder](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages) that you found Timon's zip file.
     (Yes, another zip-file. But pretty sweet not having to do one from scratch…😉)  
       
 5. 	Search for and open **App Studio** in Teams -> Import the zip-file  
@@ -170,7 +177,7 @@ If Timon doesn’t know the answer, users get help sending question/feedback to 
     Really neat and recommended way to give all colleagues someone to ask their Teams questions to, while taking the pressure of internal resources! 
 
 
-6.	Well done getting this far! (Impressive, you completed step 5 just by reading it!)  
+6.	Well done getting this far! (Impressive, you completed the step above just by reading it!)  
 
   
 7.	Click **Bots** -> **Set up** to connect your Bot ID to the Teams App.
