@@ -8,7 +8,7 @@
 
 ## 👍 Good to know before you deploy:
 ### • Technology
-Timon is built using **Power Virtual Agents** ("PVA") and **Power Automate**. Both are low-code/no-code Microsoft solutions that make app and development accessible to everyone. 
+Timon is built using **Power Virtual Agents** ("PVA") and **Power Automate**. Both are low-code/no-code Microsoft solutions that make app and bot development accessible to everyone. 
 
 Once deployed to your own environment, you can easily edit Timon's knowledge and capabilities in PVA. You're also able to rebrand/rename Timon in App Studio.  
 
