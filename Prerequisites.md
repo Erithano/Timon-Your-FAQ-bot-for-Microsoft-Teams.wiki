@@ -22,7 +22,7 @@ Timon was created with **Power Virtual Agents in Teams** (included in most Micro
 
 
 ### • Multilingual deployment
-Timon is available in [multiple languages](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages)! PVA currently only supports on language per bot. Each language is therefore its own bot.
+Timon is available in [multiple languages](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages)! PVA currently only supports one language per bot. Each language is therefore its own bot.
 
 #### ❗ **IMPORTANT** ❗ 
 To avoid bugs and many future headaches, it is **HIGHLY** recommended that you create **ONE TEAM** per **LANGUAGE**. 
