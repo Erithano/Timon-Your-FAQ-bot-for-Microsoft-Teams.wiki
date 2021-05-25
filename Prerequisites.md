@@ -7,11 +7,12 @@
 -	Finally, for the [final step](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/wiki/Deployment-Guide#step-6---pin-timon-to-the-left-rail-in-teams-for-everyone) in the Deployment Guide, you will need a **Teams Administrator** or **Global Admin** with access to the [Teams Admin Center](https://admin.teams.microsoft.com) in order to pin Timon to everyone in your organization.
 
 ## 👍 Good to know before you deploy:
-### Technology
+### • Technology
 Timon is built using **Power Virtual Agents** ("PVA") and **Power Automate**. Both are low-code/no-code Microsoft solutions that make app and development accessible to everyone. 
 
 Once deployed to your own environment, you can easily edit Timon's knowledge and capabilities in PVA. You're also able to rebrand/rename Timon in App Studio.  
-### Licensing
+
+### • Licensing
 Timon was created with **Power Virtual Agents in Teams** (included in most Microsoft/Office 365 subscriptions) in mind. Deploying Timon out-of-the-box should come at no extra cost to your organization.
 
 **To keep it short**: if you are an employee of any regular business or organization, then you **most likely** have access to this offering and can use and deploy Timon to your organization for free. 
@@ -20,7 +21,7 @@ Timon was created with **Power Virtual Agents in Teams** (included in most Micro
 ###### 💡 For more details, we recommend looking at the [official licensing documentation](https://docs.microsoft.com/en-us/power-virtual-agents/requirements-licensing-subscriptions#power-virtual-agents-for-microsoft-teams-plan) provided by Microsoft. 
 
 
-### Multilingual deployment
+### • Multilingual deployment
 Timon is available in [multiple languages](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages)! PVA currently only supports on language per bot. Each language is therefore its own bot.
 
 #### ❗ **IMPORTANT** ❗ 
@@ -28,8 +29,17 @@ To avoid bugs and many future headaches, it is **HIGHLY** recommended that you c
 
 ###### 💡 The team is just a place for Timon to "exist" - this is the back-end environment where the bot information, power automate flows and knowledge database are stored. In other words, usage is not limited to this specific team. Timon can interact with other teams, team channels and users. 
 
-### Reminder
-Timon is not an official Microsoft template. All work is provided "as is" with the hope of joy and appreciation of the recipient.
+### • Development
+This is a **passion project** developed and supported by many Microsoft employees all over the world. Hundreds of hours have gone into creating the bot, translating the content and adjusting it to "Power Virtual Agents for Teams".
+
+🤍 **Created by:**
+Erik Olsson (eriko@microsoft.com)
+
+🤍 **Supported by:**
+Patricia Zemer, Max Baldt, and many, many others...
+
+### • Reminder
+Timon is **not** an official Microsoft template. All work is provided "as is" with the hope of joy and appreciation of the recipient.
 
 The Timon template comes without any support or warranties.
 
