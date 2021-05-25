@@ -1,0 +1,27 @@
+
+## To deploy Timon, you will need:
+-	To be able to create new team **OR** already own a team in Microsoft Teams 
+-	Access to [**Power Virtual Agents**](https://docs.microsoft.com/en-us/power-virtual-agents/teams/fundamentals-what-is-power-virtual-agents-teams) in Teams, an app for creating bots in Teams ([🔗 Open in Teams](https://aka.ms/PVAForTeams))
+-	Access to [**App Studio**](https://docs.microsoft.com/en-us/power-virtual-agents/teams/fundamentals-what-is-power-virtual-agents-teams), an app for creating and editing Teams Apps within Teams ([🔗 Open in Teams](https://aka.ms/InstallTeamsAppStudio))
+
+-	Finally, for the [final step](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/wiki/Deployment-Guide#step-6---pin-timon-to-the-left-rail-in-teams-for-everyone) in the Deployment Guide, you will need a **Teams Administrator** or **Global Admin** with access to the [Teams Admin Center](https://admin.teams.microsoft.com) in order to pin Timon to everyone in your organization.
+
+## Good to know before you deploy 
+### Technology
+Timon is built using **Power Virtual Agents** ("PVA") and **Power Automate**. Both are low-code/no-code Microsoft solutions that make app and development accessible to everyone. 
+
+Once deployed to your own environment, you can easily edit Timon's knowledge and capabilities in PVA. You're also able to rebrand/rename Timon in App Studio.  
+### Licensing
+Timon was created with **Power Virtual Agents in Teams** (included in most Microsoft/Office 365 subscriptions) in mind. Deploying Timon out-of-the-box should come at no extra cost to your organization.
+
+**To keep it short**: if you are an employee of any regular business or organization, then you **most likely** have access to this offering and can use and deploy Timon to your organization for free. 
+
+
+###### 💡 For more details, we recommend looking at the [official licensing documentation](https://docs.microsoft.com/en-us/power-virtual-agents/requirements-licensing-subscriptions#power-virtual-agents-for-microsoft-teams-plan) provided by Microsoft. 
+
+### Reminder
+Timon is not an official Microsoft template. All work is provided "as is" with the hope of joy and appreciation of the recipient.
+
+The Timon template comes without any support or warranties.
+
+
