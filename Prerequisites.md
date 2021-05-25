@@ -6,7 +6,7 @@
 
 -	Finally, for the [final step](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/wiki/Deployment-Guide#step-6---pin-timon-to-the-left-rail-in-teams-for-everyone) in the Deployment Guide, you will need a **Teams Administrator** or **Global Admin** with access to the [Teams Admin Center](https://admin.teams.microsoft.com) in order to pin Timon to everyone in your organization.
 
-## 👍 Good to know before you deploy 
+## 👍 Good to know before you deploy:
 ### Technology
 Timon is built using **Power Virtual Agents** ("PVA") and **Power Automate**. Both are low-code/no-code Microsoft solutions that make app and development accessible to everyone. 
 
