@@ -2,6 +2,7 @@
 ### Getting started
 * [[Home| Home]]
 * [[About Timon | About]]
+* [[Prerequisites | Prerequisites]]
 * [[Deployment Guide | Deployment-Guide]]
 * [[Frequently Asked Questions | Frequently-Asked-Questions]]
 
