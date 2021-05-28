@@ -7,7 +7,7 @@ This article guides you through every step you need to do in order to deploy Tim
 |---------------------------|----------------------------------|-------------------------|---------------------------------|---------------------------|----------------------|
 
 ## Step 0 - Prepare for deployment
-**Recommended:** read through the [Prerequisites](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/wiki/Prerequisites) page.
+**Recommended reading:** read through the [Prerequisites](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/wiki/Prerequisites) page.
 ## Step 1 - Download Timon
 To deploy Timon to your own Teams environment, you will need to download two .zip files specific to your selected language.
 
