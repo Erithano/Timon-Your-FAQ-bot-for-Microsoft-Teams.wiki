@@ -1,6 +1,6 @@
 **Welcome** to the Timon-Your-FAQ-bot-for-Microsoft-Teams wiki!
 
-###### 💡  Use the Table of Contents section in the sidebar to navigate the wiki.
+###### 💡  Use the Table of Contents section in the sidebar to navigate the wiki ➡️
 
 ### About Timon
 
