@@ -3,6 +3,7 @@
 -	To be able to create new team **OR** already own a team in Microsoft Teams 
 -	Access to [**Power Virtual Agents**](https://docs.microsoft.com/en-us/power-virtual-agents/teams/fundamentals-what-is-power-virtual-agents-teams) in Teams, an app for creating bots in Teams ([🔗 Open in Teams](https://aka.ms/PVAForTeams))
 -	Access to [**App Studio**](https://docs.microsoft.com/en-us/power-virtual-agents/teams/fundamentals-what-is-power-virtual-agents-teams), an app for creating and editing Teams Apps within Teams ([🔗 Open in Teams](https://aka.ms/InstallTeamsAppStudio))
+-	Recommended: Have [Upload custom apps](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/build-and-test/prepare-your-o365-tenant#enable-custom-teams-apps-and-turn-on-custom-app-uploading) enabled for you. Enables quick testing of end user experience in Teams. 
 
 -	Finally, for the [final step](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/wiki/Deployment-Guide#step-6---pin-timon-to-the-left-rail-in-teams-for-everyone) in the Deployment Guide, you will need a **Teams Administrator** or **Global Admin** with access to the [Teams Admin Center](https://admin.teams.microsoft.com) in order to pin Timon to everyone in your organization.
 
