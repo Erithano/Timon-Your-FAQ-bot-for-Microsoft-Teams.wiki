@@ -4,8 +4,8 @@
 -	Access to [**Power Virtual Agents**](https://docs.microsoft.com/en-us/power-virtual-agents/teams/fundamentals-what-is-power-virtual-agents-teams) in Teams, an app for creating bots in Teams ([🔗 Open in Teams](https://aka.ms/PVAForTeams))
 -	Access to [**App Studio**](https://docs.microsoft.com/en-us/power-virtual-agents/teams/fundamentals-what-is-power-virtual-agents-teams), an app for creating and editing Teams Apps within Teams ([🔗 Open in Teams](https://aka.ms/InstallTeamsAppStudio))
 -	Recommended: Have [Upload custom apps](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/build-and-test/prepare-your-o365-tenant#enable-custom-teams-apps-and-turn-on-custom-app-uploading) enabled for you. Needed at end, so you can start without it. 
-It enables quick private testing of end user experience in Teams. 
-_PS. Can take up to 24 hours for this option to appear in Teams. So wait at least that long before getting angry and smashing your computer._ 😉
+It enables quick private testing of the end-user app experience in Teams. 
+_PS. It can take up to 24 hours for the upload custom apps option to appear in Teams after it has been enabled by a Teams administrator. So wait at least that long before getting angry and smashing your computer._ 😉
 
 -	Finally, for the [final step](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/wiki/Deployment-Guide#step-6---pin-timon-to-the-left-rail-in-teams-for-everyone) in the Deployment Guide, you will need a **Teams Administrator** or **Global Admin** with access to the [Teams Admin Center](https://admin.teams.microsoft.com) in order to pin Timon to everyone in your organization.
 
@@ -21,7 +21,7 @@ Timon is built using **Power Virtual Agents** ("PVA") and **Power Automate**. Bo
 Once deployed to your own environment, you can easily edit Timon's knowledge and capabilities in PVA. You're also able to rebrand/rename Timon in App Studio.  
 
 ### • Licensing
-Timon was created with **Power Virtual Agents in Teams** (included in most Microsoft/Office 365 subscriptions) in mind. Deploying Timon out-of-the-box should come at no extra cost to your organization.
+Timon was created with the **Power Virtual Agents in Teams** plan (included in most Microsoft/Office 365 subscriptions) in mind. Deploying Timon out-of-the-box should come at no extra cost to your organization.
 
 **To keep it short**: if you are an employee of any regular business or organization, then you **most likely** have access to this offering and can use and deploy Timon to your organization for free. 
 
@@ -30,15 +30,17 @@ Timon was created with **Power Virtual Agents in Teams** (included in most Micro
 
 
 ### • Multilingual deployment
-Timon is available in [multiple languages](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages)! PVA currently only supports one language per bot. Each language is therefore its own bot.
+Timon is available in [multiple languages](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages)!
+
+PVA currently only supports one language per bot. Each language is therefore its own bot.
 
 #### ❗ **IMPORTANT** ❗ 
 To avoid bugs and many future headaches, it is **HIGHLY** recommended that you create **ONE TEAM** per **LANGUAGE**. 
 
-###### 💡 The team is just a place for Timon to "exist" - this is the back-end environment where the bot information, power automate flows and knowledge database are stored. In other words, usage is not limited to this specific team. Timon can interact with other teams, team channels and users. 
+###### 💡 The team is just a place for Timon to "exist" - this is the back-end environment where the bot information, power automate flows and knowledge database are stored. Bot interaction scope is not limited to this specific team.  In other words, Timon can interact with other teams, team channels and users. 
 
 ### • Development
-This is a **passion project** developed and supported by many Microsoft employees all over the world. Hundreds of hours have gone into creating the bot, translating the content and adjusting it to "Power Virtual Agents for Teams".
+This is a **passion project** developed and supported by many Microsoft employees all over the world. Hundreds of hours have gone into creating the bot, translating the content and adjusting it to the "Power Virtual Agents for Teams" plan.
 
 🤍 **Created by:**
 Erik Olsson (eriko@microsoft.com)
