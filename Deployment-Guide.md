@@ -12,13 +12,14 @@ This article guides you through every step you need to do in order to deploy Tim
 To deploy Timon to your own Teams environment, you will need to download two .zip files specific to your selected language.
 
 #### Available languages (quick links)
-[![Dutch](/media/flags/24x24/NL-Netherlands-Flag-icon.png)](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages/dutch)
-[![English](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/media/flags/24x24/GB-United-Kingdom-Flag-icon.png)](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages/english)
-[![English](/media/flags/24x24/US-United-States-Flag-icon.png)](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages/english)
-[![French](/media/flags/24x24/FR-France-Flag-icon.png)](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages/french)
-[![German](/media/flags/24x24/DE-Germany-Flag-icon.png)](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages/german)
-[![Swedish](/media/flags/24x24/SE-Sweden-Flag-icon.png)](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages/swedish)
-[![Norwegian](/media/flags/24x24/NO-Norway-Flag-icon.png)](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages/norwegian)
+[Dutch](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages/dutch)
+[English](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages/english)
+[French](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages/french)
+[German](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages/german)
+[Swedish](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages/swedish)
+[Norwegian](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages/norwegian)
+
+
 1. Go to the folder for the language you want Timon to speak. 
 You can do this by either clicking one of the flags/links above, **OR** by going to [the language overview folder](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages) and selecting a language.
 1. Find the two zip files listed in that folder and click on one of them
