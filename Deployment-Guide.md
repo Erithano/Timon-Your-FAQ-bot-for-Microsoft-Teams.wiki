@@ -11,9 +11,17 @@ This article guides you through every step you need to do in order to deploy Tim
 ## Step 1 - Download Timon
 To deploy Timon to your own Teams environment, you will need to download two .zip files specific to your selected language.
 
-1. [Go here to find the overview of all available languages](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages)
-1. Go then to the language folder of your choice
-1. Find the two zip files listed and click on one of them
+#### Available languages (quick links)
+[![Dutch](/media/flags/24x24/NL-Netherlands-Flag-icon.png)](/languages/dutch)
+[![English](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/media/flags/24x24/GB-United-Kingdom-Flag-icon.png)](/languages/english)
+[![English](/media/flags/24x24/US-United-States-Flag-icon.png)](/languages/english)
+[![French](/media/flags/24x24/FR-France-Flag-icon.png)](/languages/french)
+[![German](/media/flags/24x24/DE-Germany-Flag-icon.png)](/languages/german)
+[![Swedish](/media/flags/24x24/SE-Sweden-Flag-icon.png)](/languages/swedish)
+[![Norwegian](/media/flags/24x24/NO-Norway-Flag-icon.png)](/languages/norwegian)
+1. Go to the folder for the language you want Timon to speak. 
+You can do this by either clicking one of the flags/links above, **OR** by going to [the language overview folder](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages) and selecting a language.
+1. Find the two zip files listed in that folder and click on one of them
 1. Press the "download" (or "view raw") button to download it
 1. Go back and repeat the last two steps for the second .zip file
 
@@ -36,7 +44,7 @@ To deploy Timon to your own Teams environment, you will need to download two .zi
     ###### 💡 The chosen team does not limit your bot to that specific team. The goal is to let everyone access Timon after this guide. Everything will make sense as you follow the guide (hopefully) 😉
     [[/images/Guide1.2.jpg]]  
 
-4.	Type a name ("Empty bot” for example – this bot will not be used as you’re importing Timon. Just needed to open the environment). Select **English** as the language! 
+4.	Type a name ("Empty bot” for example – this bot will not be used as you’re importing Timon. Just needed to open the environment). Select **your language**! (So if you're deploying a German Timon, you would select German here).
     *Just retry in case of an error. PVA can be too fast for itself on first launch* 😉
 
 ## Step 3 - Import Timon to your environment
