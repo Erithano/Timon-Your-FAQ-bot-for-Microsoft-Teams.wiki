@@ -1,4 +1,4 @@
-## Let's get Timon on Teams!
+## Let's get Timon into Teams!
 This article guides you through every step you need to do in order to deploy Timon to your own Teams environment. 
 
 #### 🔗 Quick links:
