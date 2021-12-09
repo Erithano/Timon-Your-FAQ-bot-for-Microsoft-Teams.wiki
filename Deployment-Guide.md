@@ -18,7 +18,8 @@ To deploy Timon to your own Teams environment, you will need to download two .zi
 [German](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages/german) -
 [Swedish](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages/swedish) -
 [Norwegian](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages/norwegian) -
-[Korean](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages/korean)
+[Korean](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages/korean) -
+[Polish](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages/polish)
 
 1. Go to the folder for the language you want Timon to speak. 
 You can do this by either clicking one of the flags/links above, **OR** by going to [the language overview folder](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages) and selecting a language.
