@@ -3,6 +3,7 @@
 During the import of Timon something broke the Flow responsible for the waving hand animation and/or feedback or questions to internal experts.
 
 Don't worry - it's an easy fix!
+
 The solution is to open the topic, delete and recreate the last step, then save the topic and **Publish**.
 
 Below screenshots show how to fix the flow for the Wave Gif, but **the approach is the same for any of Timon's three (3) included flows**
