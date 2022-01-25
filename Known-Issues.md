@@ -1,8 +1,12 @@
-# 🔇 Timon is not showing the Wave Animation, Error Code 2012 in the GIF Message #
+# 🔇 Timon is not showing the Wave Animation or feedback/questions to internal experts not working - Error Code 2012 in the GIF Message #
 
-During the import of Timon somthing broke the Flow responsible for the waving hand animation.
+During the import of Timon something broke the Flow responsible for the waving hand animation / feedback or questions to internal experts.
 
-To sovle this issue, open the Power Virtual Agents App in Teams, and open Timon within your Chatbots:
+Don't worry - it's an easy fix!
+
+These screenshots show how to fix the flow for the Wave Gif, but **the approach is the same for any of Timon's three (3) included flows**:
+
+To solve this issue, open the Power Virtual Agents App in Teams, and open Timon within your Chatbots:
 [[/images/KI1.1.jpg]]
 
 Go to the Authoring Canvas of your Greeting topic:
@@ -27,3 +31,5 @@ Save the flow:
 Try again - the issue should be solved now:
 
 [[/images/KI1.10.jpg]]
+
+_PS. Kudos to user "gavinjhunter" for reminding us to update known issues 👍_
