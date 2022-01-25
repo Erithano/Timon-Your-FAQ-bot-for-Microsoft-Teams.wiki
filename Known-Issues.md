@@ -34,4 +34,4 @@ Try again - the issue should be solved now:
 
 [[/images/KI1.10.jpg]]
 
-_PS. Kudos to user "gavinjhunter" for reminding us to update known issues 👍_
+_PS. Kudos to user "gavinjhunter" for suggesting an update in this in Known Issues 👍_
