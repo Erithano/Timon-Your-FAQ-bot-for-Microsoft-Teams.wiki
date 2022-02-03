@@ -35,3 +35,21 @@ Try again - the issue should be solved now:
 [[/images/KI1.10.jpg]]
 
 _PS. Kudos to user "gavinjhunter" for suggesting an update in this in Known Issues 👍_
+
+# 🔇 "The feedback/questions to internal experts no longer works" - Error Code 2003 #
+You may need to reauthenticate the connections.
+
+Verify connections
+With the default settings, users only need to login to a connection once. They can then use that connection until it's revoked by an admin. A possible scenario is that the password for the connection can expire or there might be a policy in your organization which sets the connector’s login token expiration after a specific amount of time. Token lifetime policies have been configured on Azure Active Directory. 
+For more information, check [this support article](https://docs.microsoft.com/en-us/power-automate/triggers-troubleshoot#verify-connections).
+
+To verify if your connections are broken:
+
+Sign into Power Automate.
+
+Go to Data > Connections.
+
+Find the connection that's used in your flow.
+
+Select Fix connections, and then update the credentials for your connection if there is a Fix connection message next to the Status column.
+![Fix connection in Power Automate](https://docs.microsoft.com/en-us/power-automate/media/triggers-introduction/9de1dc46f08b7848f7080f4998f6b243.png)
