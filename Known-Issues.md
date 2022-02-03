@@ -44,13 +44,15 @@ You may need to reauthenticate the connections in Power Automate. Just a few cli
 With the default settings, users only need to login to a connection once. They can then use that connection until it's revoked by an admin. A possible scenario is that the password for the connection can expire or there might be a policy in your organization which sets the connector’s login token expiration after a specific amount of time. Token lifetime policies have been configured on Azure Active Directory. 
 For more information, check [this support article](https://docs.microsoft.com/en-us/power-automate/triggers-troubleshoot#verify-connections).
 
-To verify if your connections are broken:
+To verify if your connections needs fixing:
 
 Sign into Power Automate.
 
-Go to Data > Connections.
+Go to the environment where you have deployed Timon. 
+
+Data > Connections.
 
 Find the connection that's used in your flow.
 
 Select Fix connections, and then update the credentials for your connection if there is a Fix connection message next to the Status column.
-![Fix connection in Power Automate](https://docs.microsoft.com/en-us/power-automate/media/triggers-introduction/9de1dc46f08b7848f7080f4998f6b243.png)
+![Fix connection in Power Automate](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/blob/main/media/fix%20connections%20-%20Power%20Automate.png)
