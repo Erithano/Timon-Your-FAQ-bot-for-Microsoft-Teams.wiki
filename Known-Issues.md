@@ -37,9 +37,10 @@ Try again - the issue should be solved now:
 _PS. Kudos to user "gavinjhunter" for suggesting an update in this in Known Issues 👍_
 
 # 🔇 "The feedback/questions to internal experts no longer works" - Error Code 2003 #
-You may need to reauthenticate the connections.
+You may need to reauthenticate the connections in Power Automate. Just a few clicks to fix 🙂. Your Timon is fine.
 
-Verify connections
+**Verify connections**
+
 With the default settings, users only need to login to a connection once. They can then use that connection until it's revoked by an admin. A possible scenario is that the password for the connection can expire or there might be a policy in your organization which sets the connector’s login token expiration after a specific amount of time. Token lifetime policies have been configured on Azure Active Directory. 
 For more information, check [this support article](https://docs.microsoft.com/en-us/power-automate/triggers-troubleshoot#verify-connections).
 
