@@ -170,7 +170,7 @@ You can do this by either clicking one of the flags/links above, **OR** by going
     [[/images/Guide4.1.jpg]]  
     ###### 💡 *Sure, you could click **Open the bot** to quickly try Timon in Teams for yourself. But it’s not the full Teams app experience. Trust the guide. Keep going. You got this far, right 😊?*
       
-2.	**Scroll down** to locate your unique ID (Called App ID in the PVA UI). Copy it.  
+2.	**Scroll down** to locate your unique bot ID (Called Bot app ID in the PVA UI). Copy it.  
     [[/images/Guide4.2.jpg]]  
       
 3.	If you already have the [Adoption Hub](https://aka.ms/TheAdoptionHub) or your own home app, use that Teams app.
