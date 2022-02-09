@@ -165,7 +165,9 @@ You can do this by either clicking one of the flags/links above, **OR** by going
 ###### 💡 Feel free to write “share feedback” if you wish to test the feedback flow as well (I would).  
   
 ## Step 5 - Connect Timon (your bot) to a Teams App so you can test and share it in Teams!
-  
+ 
+**PVA UI UPDATE 2022:** **Just click Manage➡️Details to locate your unique Bot ID much faster! (skip step 1 and 2 below)**.
+ 
 1.	Sharing is caring. Locate your ID. Click **Publish** 🡒 **Share the bot** 🡒 **Submit for admin approval.** (Relax! Nothing is sent at the first click 😉)  
     [[/images/Guide4.1.jpg]]  
     ###### 💡 *Sure, you could click **Open the bot** to quickly try Timon in Teams for yourself. But it’s not the full Teams app experience. Trust the guide. Keep going. You got this far, right 😊?*
