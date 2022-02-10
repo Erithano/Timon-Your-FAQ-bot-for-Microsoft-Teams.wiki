@@ -198,9 +198,11 @@ You can do this by either clicking one of the flags/links above, **OR** by going
 6.	Well done getting this far! (Impressive, you completed the step above just by reading it!)  
 
   
-7.	Click **Bots** 🡒 **Set up** to connect your Bot ID to the Teams App.
+7.	Click **Bots** 🡒 **Set up** to connect your own Bot ID to the Teams App.
 
-    [[/images/Guide4.4.jpg]]  
+    [[/images/Guide4.4.jpg]]
+ 
+If you're using a new 2022 Teams app for Timon, you click **Edit**
 
     ###### *Did you notice the black theme switch? Good, gotta keep you awake - just a few more things to do! 😋*
   
