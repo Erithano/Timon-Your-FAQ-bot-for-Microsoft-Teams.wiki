@@ -175,7 +175,7 @@ You can do this by either clicking one of the flags/links above, **OR** by going
 2.	**Scroll down** to locate your unique bot ID (Called Bot app ID in the PVA UI). Copy it.  
     [[/images/Guide4.2.jpg]]  
       
-3.	If you already have the [Adoption Hub](https://aka.ms/TheAdoptionHub) or your own home app, use that Teams app.
+3.	**Skip this step if just deploying Timon.** If you already have the [Adoption Hub](https://aka.ms/TheAdoptionHub) or your own home app, use that Teams app.
     *"What are you talking about?" – Well, some organizations have existing apps they are adding Timon into.* **Skip this step if just deploying Timon.**
       
 4.	Get your empty premade Teams App for Timon ("**Timon Empty Manifest** (your language)**.zip**")ready that you downloaded in Step 1. 
