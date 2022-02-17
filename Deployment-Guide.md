@@ -203,7 +203,7 @@ You can do this by either clicking one of the flags/links above, **OR** by going
 
     [[/images/Guide4.4.jpg]]
  
-        If you're using a new 2022 manifest (Teams App Zip file) for Timon, just click **Edit**
+        If your manifest (Teams App Zip file) for Timon shows edit, just click **Edit**
     [[/images/Guide4.4.1.png]]
 
     ###### *Did you notice the black theme switch? Good, gotta keep you awake - just a few more things to do! 😋*
