@@ -169,7 +169,7 @@ You can do this by either clicking one of the flags/links above, **OR** by going
  
 **PVA UI UPDATE 2022:** **Just click Manage➡️Details to locate your unique Bot ID much faster! (skip step 1 and 2 below)**.
  
-1.	Sharing is caring. Locate your ID. Click **Publish** 🡒 **Share the bot** 🡒 **Submit for admin approval.** (Relax! Nothing is sent at the first click 😉)  
+1.	Sharing is caring. Locate your ID. Click **Publish** 🡒 **Make the bot available to others** 🡒 **Availability options** 🡒 **Show to everyone in my org** (Relax! Nothing is sent at this click 😉)  
     [[/images/Guide4.1.jpg]]  
     ###### 💡 *Sure, you could click **Open the bot** to quickly try Timon in Teams for yourself. But it’s not the full Teams app experience. Trust the guide. Keep going. You got this far, right 😊?*
       
