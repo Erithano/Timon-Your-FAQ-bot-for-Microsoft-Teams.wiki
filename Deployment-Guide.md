@@ -314,7 +314,7 @@ The **Teams Administrator** or **Global Admin** can make it happen in the **Team
 
     YAY🥳🐱‍🏍! 
 
-Soon it’ll look like the image at the top of [step 5](Deployment-Guide#pin-timon-to-the-left-rail-in-teams-for-everyone) for all! #BePatient
+Soon it’ll look like the image at the top of [Step 6](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/wiki/Deployment-Guide#step-6---pin-timon-to-the-left-rail-in-teams-for-everyone) for all! #BePatient
       
 **Does it work? If so:**
 
@@ -330,10 +330,10 @@ Soon it’ll look like the image at the top of [step 5](Deployment-Guide#pin-tim
 # Otherwise: Congratulations😀🚀👍! #
 You now have Timon deployed to your own environment in your organization. 
 
-It is now up to you do make any edits or additions - if you want to!
+It is now up to you to make any edits or additions - if you want to!
 
 Note that most links in Timon's replies are so-called "evergreen" links. 
-They point to official Microsoft support articles and/or Microsoft Docs. These are kept up to date by Microsoft. Even if you decided not to maintain or develop your Timon, the links will still carry users to up-to-date information. This guide only covers the bot Timon, who can now answer user questions about Teams in Teams (thanks to "PVA")! 
+They point to official Microsoft support articles and/or Microsoft Docs. These are kept up to date by Microsoft. Even if you decide not to maintain or update your Timon, the links will still carry users to up-to-date information. This guide only covers the bot Timon, who can now answer user questions about Teams in Teams (thanks to "PVA")! 
 
 ### ❗ Important reminder ❗
 ###### Note that this is not an officially supported template. All work is provided "as is" with the hope of joy and appreciation of the recipient. 
