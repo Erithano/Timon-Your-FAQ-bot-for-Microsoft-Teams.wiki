@@ -1,3 +1,6 @@
+# Update June 2022: There are no known issues for the latest English and German version. #
+💡Below known issues relate to other languages and older versions.
+
 # 🔇 Timon is not showing the Wave Animation or feedback/questions to internal experts not working - Error Code 2012 in the GIF Message #
 
 During the import of Timon something broke the Flow responsible for the waving hand animation and/or feedback or questions to internal experts.
