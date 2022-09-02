@@ -180,16 +180,16 @@ You can do this by either clicking one of the flags/links above, **OR** by going
 3.	**Skip this step if just deploying Timon.** If you already have the [Adoption Hub](https://aka.ms/TheAdoptionHub) or your own home app, use that Teams app.
     *"What are you talking about?" – Well, some organizations have existing apps they are adding Timon into.* **Skip this step if just deploying Timon.**
       
-4.	Get your empty premade Teams App for Timon ("**Timon Empty Manifest** (your language)**.zip**")ready that you downloaded in Step 1. 
+4.	Get your empty premade Teams App for Timon ("**Timon Empty Manifest** (your language)**.zip**") ready that you downloaded in Step 1. 
 ###### Did you forget to download it? You can find it in the same [language folder](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages) that you found Timon's zip file. (Yes, another zip-file. But pretty sweet not having to do one from scratch…😉)  
       
-5. 	Search for and open **App Studio** in Teams 🡒 Import the zip-file  
+5. 	Search for and open the app **Developer Portal** in Teams (September 2022: App Studio has been retired but steps are basically identical) 🡒 Click the App tab in Developer Portal 🡒 Import app and choose the zip-file  
     [[/images/Guide4.3.jpg]]  
   
   
-    The manifest is a Teams app (zip file) that you upload as a custom app in Teams or easily edit in the [Teams "App Studio"](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/build-and-test/app-studio-overview). This means, for example, that you can test the app only for you or selected colleagues. You can also add additional [tabs](https://docs.microsoft.com/en-us/microsoftteams/platform/tabs/what-are-tabs) (web content) to your Timon with App Studio, if you like.
+    The manifest is a Teams app (zip file) that you upload as a custom app in Teams or easily edit in the [Teams app "Developer Portal"](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/build-and-test/teams-developer-portal). This means, for example, that you can test the app only for you or selected colleagues. You can also add additional [tabs](https://docs.microsoft.com/en-us/microsoftteams/platform/tabs/what-are-tabs) (web content) to your Timon with Developer Portal, if you like.
 
-    *Note that you need [admin permission to upload custom apps in Teams](https://docs.microsoft.com/en-us/microsoftteams/teams-custom-app-policies-and-settings#user-custom-app-policy) and access to “App Studio” in Teams.*  
+    *Note that you need [admin permission to upload custom apps in Teams](https://docs.microsoft.com/en-us/microsoftteams/teams-custom-app-policies-and-settings#user-custom-app-policy) and access to “Developer Portal” in Teams.*  
   
     You can [upload a custom app in Teams](https://docs.microsoft.com/en-us/microsoftteams/upload-custom-apps) to try for yourself, but again… Sharing is caring.  
   
