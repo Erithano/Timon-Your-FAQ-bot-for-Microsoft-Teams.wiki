@@ -20,3 +20,4 @@ _These values are prefilled in each respective language manifest (Empty Timon Te
 | Italian   | IT            | 2c      | 10645ad9-6d4f-46ae-9e2a-2ab1c5fe842c |
 | Japanese  | JA            | 2d      | 10645ad9-6d4f-46ae-9e2a-2ab1c5fe842d |
 | Danish    | DA            | 2e      | 10645ad9-6d4f-46ae-9e2a-2ab1c5fe842e |
+| Chinese Traditional | ZH-TW         | 2f      | 10645ad9-6d4f-46ae-9e2a-2ab1c5fe842f |
