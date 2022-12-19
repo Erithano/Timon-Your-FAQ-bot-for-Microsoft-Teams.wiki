@@ -168,7 +168,7 @@ You can do this by either clicking one of the flags/links above, **OR** by going
   
 ## Step 5 - Connect Timon (your bot) to a Teams App so you can test and share it in Teams!
  
-**PVA UI UPDATE 2022:** **Just click Manage➡️Details to locate your unique Bot ID much faster! (skip step 1 and 2 below)**.
+### **PVA UI UPDATE 2022:** **Just click Manage➡️Details to locate your unique Bot ID much faster! (skip 1 and 2 below)**.
  
 1.	Sharing is caring. Locate your ID. Click **Publish** 🡒 **Make the bot available to others** 🡒 **Availability options** 🡒 **Show to everyone in my org** (Relax! Nothing is sent at this click 😉)  
     [[/images/Guide4.1.jpg]]  
@@ -183,11 +183,11 @@ You can do this by either clicking one of the flags/links above, **OR** by going
 4.	Get your empty premade Teams App for Timon ("**Timon Empty Manifest** (your language)**.zip**") ready that you downloaded in Step 1. 
 ###### Did you forget to download it? You can find it in the same [language folder](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages) that you found Timon's zip file. (Yes, another zip-file. But pretty sweet not having to do one from scratch…😉)  
       
-5. 	Search for and open the app **Developer Portal** in Teams (September 2022: App Studio has been retired but steps are basically identical) 🡒 Click the App tab in Developer Portal 🡒 Import app and choose the zip-file  
+5. 	# Search for and open the app "Developer Portal" in Teams (Please note! September 2022: App Studio has been retired but steps are basically identical) 🡒 Click the App tab in Developer Portal 🡒 Import app and choose the zip-file  
     [[/images/Guide4.3.jpg]]  
   
   
-    The manifest is a Teams app (zip file) that you upload as a custom app in Teams or easily edit in the [Teams app "Developer Portal"](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/build-and-test/teams-developer-portal). This means, for example, that you can test the app only for you or selected colleagues. You can also add additional [tabs](https://docs.microsoft.com/en-us/microsoftteams/platform/tabs/what-are-tabs) (web content) to your Timon with Developer Portal, if you like.
+    The manifest is a Teams app (zip file) that you upload as a custom app in Teams or easily edit in the [Teams app "Developer Portal"](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/build-and-test/teams-developer-portal). This means, for example, that you can test the app only for you or selected colleagues. You can also add additional [tabs](https://docs.microsoft.com/en-us/microsoftteams/platform/tabs/what-are-tabs) (web content) to your Timon with **Developer Portal**, if you like.
 
     *Note that you need [admin permission to upload custom apps in Teams](https://docs.microsoft.com/en-us/microsoftteams/teams-custom-app-policies-and-settings#user-custom-app-policy) and access to “Developer Portal” in Teams.*  
   
