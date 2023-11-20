@@ -13,7 +13,7 @@ Timon (and Tima) add the following to the above work mentioned:
 
 ### Know before you GO 🚀
 
-❗These are NOT official Microsoft bots.  
+❗These are NOT official Microsoft Copilots.  
 ❗There is NO SUPPORT included. You're on your own. Use the guide.  
 ❗Again, refer to the guide for all specific help around Timon or Tima.  
 ❗More languages may or may not become available. All will show here.  
