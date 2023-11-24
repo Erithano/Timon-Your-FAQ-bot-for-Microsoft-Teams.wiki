@@ -1,6 +1,6 @@
 ## Table of Contents
 ### Getting started
-* [[Home| Home]]
+* [[Home 🏡| Home]]
 * [[About Timon | About]]
 * [[Prerequisites | Prerequisites]]
 * [[Deployment Guide | Deployment-Guide]]
