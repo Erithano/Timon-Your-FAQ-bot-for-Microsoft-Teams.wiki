@@ -1,7 +1,7 @@
 
 ## 🚀 To deploy Timon, you will need:
 
-View our [AI✨](AI✨) documentation to get familiar with your options]
+View our [AI✨](AI✨) documentation to get familiar with your options.
 
 -	To be able to create new team **OR** already own a team in Microsoft Teams 
 -	Access to [**Microsoft Copilot Studio (previously PVA)**](https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio) in Teams, an app for creating bots in Teams ([🔗 Open in Teams](https://aka.ms/PVAForTeams))
