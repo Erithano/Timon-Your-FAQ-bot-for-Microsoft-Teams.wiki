@@ -17,9 +17,9 @@ $200/month + $3.5/1000 responses*
 -   Data stays in your tenant
 -   Azure subscription and Azure OpenAI service needed for AI to run in your own tenant
 -   Knowledge is basically unlimited = Azure OpenAI GPT model can handle any topic. 
-_Like ChatGPT, knowledge training data has a cutoff date of 2021-2022 for GPT 3.5 Turbo, and April 2023 for GPT 4 Turbo (preview)_
+_Like ChatGPT, knowledge training data has a cutoff date of September 2021 for GPT 3.5 Turbo, and April 2023 for GPT 4 Turbo (preview)_
 
-## Option 2 - Timon AI Only - (US region and English only)
+## Option 2 - Timon AI Only - (U.S. region and English only)
 
 $200/month*
 
