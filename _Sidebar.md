@@ -9,7 +9,7 @@
 
 ### Deployment Appendix
 * [[Update Timon's knowledge|Timon's-Knowledge]]
-* [[AI✨|https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/wiki/AI-%E2%9C%A8]]
+* [[AI✨|AI✨]]
 * [[How to edit, create and design answers|How-to-edit,-create-and-design-answers]]
 * [[Change default behavior when not understanding the user's intent|Change-Timon's-default-behavior-when-not-understanding-the-user's-intent]]
 * [[PVA Bonus Tips|PVA-Bonus-Tips]]
