@@ -13,7 +13,7 @@ We’re excited to announce that Timon, your adoption copilot for Microsoft Team
 With this new feature, Timon can now understand natural language and generate responses that are tailored to the user’s needs. 
 This milestone moves Timon to the next level; from being a chat bot to the whole new experience of a custom copilot. 
 
-Timon is ready to help your users with AI! See our latest AI capabilities here: [CLICK HERE ✨](AI)
+Timon is ready to help your users with AI! See our latest AI capabilities here: [CLICK HERE ✨](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/wiki/AI-%E2%9C%A8)
 
 
 ## About Timon
