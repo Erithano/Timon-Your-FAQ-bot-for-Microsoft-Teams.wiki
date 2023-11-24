@@ -1,7 +1,7 @@
 
 ## 🚀 To deploy Timon, you will need:
 -	To be able to create new team **OR** already own a team in Microsoft Teams 
--	Access to [**Power Virtual Agents**](https://docs.microsoft.com/en-us/power-virtual-agents/teams/fundamentals-what-is-power-virtual-agents-teams) in Teams, an app for creating bots in Teams ([🔗 Open in Teams](https://aka.ms/PVAForTeams))
+-	Access to [**Microsoft Copilot Studio (previously PVA)**](https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio) in Teams, an app for creating bots in Teams ([🔗 Open in Teams](https://aka.ms/PVAForTeams))
 -	Access to [**Developer Portal**](https://learn.microsoft.com/en-us/microsoftteams/platform/concepts/build-and-test/teams-developer-portal), an app for creating and editing Teams Apps within Teams ([🔗 Open in browser](https://dev.teams.microsoft.com/home)
 -	Recommended: Have [Upload custom apps](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/build-and-test/prepare-your-o365-tenant#enable-custom-teams-apps-and-turn-on-custom-app-uploading) enabled for you. Needed at end, so you can start without it. 
 It enables quick private testing of the end-user app experience in Teams. 
