@@ -30,7 +30,7 @@ $200/month*
 -   Azure subscription is optional (not required)
 -   In default configuration: Knowledge is based on your choice of data sources, not the Azure OpenAI service. (This means that evergreen live public URL sources, internal SharePoint sites, internal OneDrive links, and more data source options are available. URLs have no cutoff date, always latest info).
 
-*Both options will include 25 000 message capacity per tenant/month [Details will follow here soon](https://www.microsoft.com)
+*Both options will include 25 000 message capacity per tenant/month [Official Copilot Studio details here](https://www.microsoft.com/en-us/microsoft-copilot/microsoft-copilot-studio#Pricing)
 
 > [!TIP]
 > Some more Info:
