@@ -41,15 +41,15 @@ You can do this by either clicking one of the flags/links above, **OR** by going
     [[/images/Guide1.1.jpg]]  
     Create a regular team. If using Teams for Education, a “Class team” won’t work.
 
-2. 	Search for the **Power Virtual Agents** app in Teams. If you already have it, open it.
+2. 	Search for the **Power Virtual Agents** app in Teams (soon renamed **Microsoft Copilot Studio**). If you already have it, open it.
 
-3.	In **Power Virtual Agents**, select **Start now** 🡒 and select the team to associate Timon with. In this guide, the team "Timon’s Support Team" was selected. 
+3.	In **Power Virtual Agents** (soon renamed **Microsoft Copilot Studio**) , select **Start now** 🡒 and select the team to associate Timon with. In this guide, the team "Timon’s Support Team" was selected. 
 
     ###### 💡 The chosen team does not limit your Copilot to that specific team. The goal is to let everyone access Timon after this guide. Everything will make sense as you follow the guide (hopefully) 😉
     [[/images/Guide1.2.jpg]]  
 
 4.	Type a name ("Empty Copilot for example – this Copilot will not be used as you’re importing Timon. Just needed to open the environment). Select **your language**! (So if you're deploying a German Timon, you would select German here).
-    *Just retry in case of an error. PVA can be too fast for itself on first launch* 😉
+    *Takes a few seconds to complete...* 😉
 
 ## Step 3 - Import Timon to your environment
 ### Find and access your new environment in a browser
