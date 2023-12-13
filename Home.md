@@ -18,7 +18,7 @@ Timon is ready to help your users with AI! See our latest AI capabilities here: 
 
 ## About Timon
 
- **Timon** was born in 2021.
+ **Timon** was born in 2021, has been used by over 1 Million users, and got a game changing Azure OpenAI-update in Nov 2023
 
 🐱‍👤 Created by Erik Olsson [_eriko@microsoft.com_](mailto:eriko@microsoft.com) – Global Technical Amplification Lead 🐱‍👤  
 🐱‍👤 Supported by Max Baldt [_mabaldt@microsoft.com_](mailto:mabaldt@microsoft.com) – Modern Work Cloud Solution Architect 🐱‍👤  
@@ -32,6 +32,6 @@ Timon [Team on] and Tima [Teama] are adoption copilots for Microsoft Teams, M365
 * They import into your Copilot Studio (Power Virtual Agents Teams app), when you follow the guide.  
 * They can help users send questions/feedback to your internal experts (Optional - Can be turned off).  
 * And by doing all that, they can save you time and money while users learn about Teams, M365 and more.
-* New in 2023: By adding AI features, you can extend Timon to be a *true* Copilot!🧑‍🚀See: [AI-fy your Timon](AI)
+* New in 2023: By adding AI features, you can extend Timon to be a *true* Copilot!🧑‍🚀 [CLICK HERE ✨](AI✨)
 
 [[/images/TimonHiWhite.jpg|Timon (Global), Tima (Swedish)]]
