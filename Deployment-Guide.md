@@ -14,7 +14,7 @@ To deploy Timon to your own Teams environment, you will need to download two .zi
 #### Available languages (quick links)
 [Dutch](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages/dutch) -
 [English - AI✨](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages/english) -
-[French](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages/french) -
+[French - AI✨](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages/french) -
 [German - AI✨](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages/german) -
 [Swedish - AI✨](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages/swedish) -
 [Norwegian](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/tree/main/languages/norwegian) -
