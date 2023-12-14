@@ -8,7 +8,8 @@ How to add an Azure OpenAI Deployment to Timon 🚀
 To create an Azure OpenAI Instance you will need:
 
 You might be required to fill out a form [Take me to the form](https://aka.ms/oai/access)
-On question 19 - (Choose GPT-4, then option 2 "Chatbot and conversational agent creation")
+
+(_On question 19 - Choose GPT-4, then option 2 "Chatbot and conversational agent creation"_)
 
 
 3 - Access to a PVA Premium License (Erik to the rescue)
