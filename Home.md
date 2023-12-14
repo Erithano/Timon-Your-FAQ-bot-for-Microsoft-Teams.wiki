@@ -13,7 +13,7 @@ We’re excited to announce that Timon, your adoption copilot for Microsoft Team
 With this new feature, Timon can now understand natural language and generate responses that are tailored to the user’s needs. 
 This milestone moves Timon to the next level; from being a chat bot to the whole new experience of a custom copilot. 
 
-Timon is ready to help your users with AI! See our latest AI capabilities here: [CLICK HERE ✨](AI✨)
+Timon is ready to help your users with AI! See our latest AI capabilities here: [CLICK HERE for your AI✨ options](AI✨)
 
 
 ## About Timon
@@ -32,6 +32,6 @@ Timon [Team on] and Tima [Teama] are adoption copilots for Microsoft Teams, M365
 * They import into your Copilot Studio (Power Virtual Agents Teams app), when you follow the guide.  
 * They can help users send questions/feedback to your internal experts (Optional - Can be turned off).  
 * And by doing all that, they can save you time and money while users learn about Teams, M365 and more.
-* New in 2023: By adding AI features, you can extend Timon to be a *true* Copilot!🧑‍🚀 [CLICK HERE ✨](AI✨)
+* New in 2023: By adding AI features, you can extend Timon to be a *true* Copilot!🧑‍🚀 [CLICK HERE for your AI✨ options](AI✨)
 
 [[/images/timon2.0.jpg|Timon (Global), Tima (Swedish)]]
