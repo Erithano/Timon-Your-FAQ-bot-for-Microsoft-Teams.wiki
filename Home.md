@@ -34,4 +34,4 @@ Timon [Team on] and Tima [Teama] are adoption copilots for Microsoft Teams, M365
 * And by doing all that, they can save you time and money while users learn about Teams, M365 and more.
 * New in 2023: By adding AI features, you can extend Timon to be a *true* Copilot!🧑‍🚀 [CLICK HERE ✨](AI✨)
 
-[[/images/TimonHiWhite.jpg|Timon (Global), Tima (Swedish)]]
+[[/images/timon2.0.jpg|Timon (Global), Tima (Swedish)]]
