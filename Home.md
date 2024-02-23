@@ -2,7 +2,7 @@
 
 ###### 💡  Use the Table of Contents section in the sidebar to navigate the wiki ➡️
 
-## 🚀Update November 2023: Check out the new AI capabilities!✨🧑‍🚀🚀
+## 🚀Update 2024: Check out the new AI capabilities!✨🧑‍🚀🚀
  #### AI✨ UPDATE 2023 
  
  Microsoft Copilot Studio is here! (Evolving from Power Virtual Agents)
