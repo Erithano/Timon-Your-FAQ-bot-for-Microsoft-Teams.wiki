@@ -1,0 +1,27 @@
+{
+	"folders": [
+		{
+			"path": "../../../../TimonGH-mb/Timon-Your-FAQ-bot-for-Microsoft-Teams"
+		},
+		{
+			"name": "Timon-Your-FAQ-bot-for-Microsoft-Teams.wiki",
+			"path": "../../../../TimonGH-mb/Wiki/Timon-Your-FAQ-bot-for-Microsoft-Teams.wiki"
+		},
+		{
+			"name": "Timon-Your-FAQ-bot-for-Microsoft-Teams.wiki",
+			"path": "."
+		},
+		{
+			"name": "Timon-Your-FAQ-bot-for-Microsoft-Teams",
+			"path": "../../../Timon-Your-FAQ-bot-for-Microsoft-Teams"
+		},
+		{
+			"path": "../../../../HA"
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"*.yaml": "home-assistant"
+		}
+	}
+}
