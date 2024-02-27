@@ -2,8 +2,6 @@
 
 ### Requirements 
 
-- To use Conversational AI in Copilots today, you will need a Copilot (PVA) Environment hosted in the US region
-- The Copilots' language needs to be English (US)
 
 That's it! Let's get started!!!
 
