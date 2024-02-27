@@ -7,7 +7,9 @@
  
  Microsoft Copilot Studio is here! (Evolving from Power Virtual Agents)
 
-[![Copilot Studio Announcement](https://img.youtube.com/vi/WVn57PXoFPE/0.jpg)](https://www.youtube.com/watch?v=WVn57PXoFPE "See it on YouTube!")
+## Deployment Video available here: 
+
+[![**HOW TO INSTALL TIMON**](https://i.ytimg.com/vi/zZ60dGe-Gro/maxresdefault.jpg)](https://www.youtube.com/watch?v=zZ60dGe-Gro)
 
 We’re excited to announce that Timon, your adoption copilot for Microsoft Teams and Microsoft 365, has been upgraded with generative AI capabilities. 
 With this new feature, Timon can now understand natural language and generate responses that are tailored to the user’s needs. 
@@ -15,6 +17,7 @@ This milestone moves Timon to the next level; from being a chat bot to the whole
 
 Timon is ready to help your users with AI! See our latest AI capabilities here: [CLICK HERE for your AI✨ options](AI✨)
 
+[![Copilot Studio Announcement](https://img.youtube.com/vi/WVn57PXoFPE/0.jpg)](https://www.youtube.com/watch?v=WVn57PXoFPE "See it on YouTube!")
 
 ## About Timon
 
