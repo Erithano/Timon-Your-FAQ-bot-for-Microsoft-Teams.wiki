@@ -8,6 +8,7 @@ This article guides you through every step you need to do in order to deploy Tim
 
 ## Step 0 - Prepare for deployment
 **Recommended reading:** read through the [Prerequisites](https://github.com/Erithano/Timon-Your-FAQ-bot-for-Microsoft-Teams/wiki/Prerequisites) page.
+
 **Don't like reading?** - Watch the video: [![**HOW TO INSTALL TIMON**](https://i.ytimg.com/vi/zZ60dGe-Gro/maxresdefault.jpg)](https://www.youtube.com/watch?v=zZ60dGe-Gro "How To Install Timon")
 
 
